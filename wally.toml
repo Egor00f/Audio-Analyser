@@ -10,7 +10,7 @@ registry = "https://github.com/UpliftGames/wally-index"
 # or server
 realm = "shared"
 
-license = ""
+license = "GPL-3.0"
 
 repository = "https://github.com/Egor00f/Audio-Analyser"
 
