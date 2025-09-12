@@ -1,0 +1,64 @@
+{
+	"name": "Tests",
+	"tree": {
+		"$className": "DataModel",
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage",
+			"Packages": { 
+				"$path": "Packages",
+				"AudioAnalyzer": {
+					"$path": "src"
+				}
+			}
+		},
+		"Workspace": {
+			"$className": "Workspace",
+			"aPlayer": {
+				"$className": "AudioPlayer",
+				"$properties":{
+					"AssetId": "rbxassetid://132959098995456",
+					"AutoLoad": true
+				}
+			},
+			"wire": {
+				"$className": "Wire"
+			},
+			"audio": {
+				"$className": "Wire"
+			},
+			"output": {
+				"$className": "AudioDeviceOutput"
+			},
+			"$properties": {
+				"Gravity": 0
+			}
+		},
+		"StarterGui": {
+			"$className": "StarterGui",
+			"ScreenGui": {
+				"$className": "ScreenGui",
+				"Frame": {
+					"$className": "Frame",
+					"$properties": {
+						"Size": {"UDim2": [[0.5, 0], [0.9, 0]]},
+						"Position": {"UDim2": [[0.0, 0], [0.1, 0]]}
+					}
+				},
+				"SpectreFrame": {
+					"$className": "Frame",
+					"$properties": {
+						"Size": {"UDim2": [[0.5, 0], [0.9, 0]]},
+						"Position": {"UDim2": [[0.5, 0], [0.1, 0]]}
+					}
+				}
+			}
+		},
+		"StarterPlayer": {
+			"$className": "StarterPlayer",
+			"StarterPlayerScripts": {
+				"$className": "StarterPlayerScripts",
+				"$path": "tests"
+			}
+		}
+	}
+}

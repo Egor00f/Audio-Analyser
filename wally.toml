@@ -1,5 +1,5 @@
 [package]
-name = "owner/packagename"
+name = "egor00f/audio-ui-analyser"
 
 description = "description of package"
 
@@ -12,16 +12,18 @@ realm = "shared"
 
 license = ""
 
-repository = "https://github/"
+repository = "https://github.com/Egor00f/Audio-Analyser"
 
-authors = ["You <you mail>"]
+authors = ["Egor00f <velikiydolbayeb@gmail.com>"]
 
 private = false
 
 [dependencies]
-
+stdlib = "egor00f/stdlib@0.1.20"
+UIlib = "egor00f/uilib@0.1.2-1"
 
 [server-dependencies]
 
 
 [dev-dependencies]
+

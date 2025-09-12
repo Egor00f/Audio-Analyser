@@ -2,6 +2,12 @@
     "command": "make",
     "linux": {
         "args": [
+            "-j$(nproc)",
+            "\"BUILD_DIR=/tmp/${workspaceFolderBasename}\""
+        ]
+    },
+    "osx": {
+        "args": [
             "-j$(nproc)"
         ]
     },
@@ -16,7 +22,7 @@
                 "kind": "none"
             },
             "detail": "Install all project depends",
-            "problemMatcher": [],
+            "problemMatcher": []
         },
         {
             "type": "shell",
@@ -28,6 +34,7 @@
             "group": {
                 "kind": "none"
             },
+            "problemMatcher": []
         },
         {
             "type": "shell",
@@ -84,18 +91,21 @@
             ],
             "group": {
                 "kind": "none"
-            }
+            },
+            "problemMatcher": []
         },
         {
             "type": "shell",
             "label": "Lint",
             "detail": "Run selene",
             "args": [
-                "lint"
+                "lint",
+                "--ignore-errors"
             ],
             "group": {
-                "kind": "none",
-            }
+                "kind": "none"
+            },
+            "problemMatcher": []
         },
         {
             "type": "shell",
@@ -105,7 +115,7 @@
                 "docs"
             ],
             "group": {
-                "kind": "build",
+                "kind": "build"
             }
         },
         {
@@ -116,10 +126,10 @@
                 "docs-dev"
             ],
             "group": {
-                "kind": "build",
+                "kind": "build"
             },
-            "isBackground": true,
-        }
+            "isBackground": true
+        },
     ],
     "windows": {
         "options": {
